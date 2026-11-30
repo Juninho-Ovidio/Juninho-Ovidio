@@ -1,16 +1,23 @@
-## Hi there 👋
+<!-- O banner é versionado junto com este README. -->
+<p align="center">
+  <img src="./assets/profile-banner.svg" alt="Juninho Ovidio — Front-end, web design e infraestrutura de TI" width="960">
+</p>
 
-<!--
-**Juninho-Ovidio/Juninho-Ovidio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Sobre mim
 
-Here are some ideas to get you started:
+Desenvolvo sites, landing pages e e-commerces, do layout no Figma à implementação responsiva. Também trabalho com redes, manutenção e suporte técnico.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projetos em destaque
+
+| Projeto | O que você encontra | Tecnologias |
+| --- | --- | --- |
+| **[TreinoUp](https://github.com/Juninho-Ovidio/TreinoUp)** | App instalável para acompanhar alimentação, treinos e evolução física. | Next.js · TypeScript · Supabase |
+| **[Gabriel Personal](https://github.com/Juninho-Ovidio/GPersonal)** | Landing page responsiva para apresentar serviços de personal trainer e consultoria online. | React · vinext · Cloudflare |
+
+## Ferramentas
+
+**Interface** · Figma, HTML, CSS e Tailwind CSS  
+**Desenvolvimento** · JavaScript, TypeScript, React e Next.js  
+**Dados e versionamento** · Supabase, Git e GitHub
+
+[Explorar meus repositórios →](https://github.com/Juninho-Ovidio?tab=repositories)
