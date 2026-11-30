@@ -5,14 +5,27 @@
 
 ## Sobre mim
 
-Desenvolvo sites, landing pages e e-commerces, do layout no Figma à implementação responsiva. Também trabalho com redes, manutenção e suporte técnico.
+Sou desenvolvedor front-end e web designer. Crio sites, landing pages e e-commerces, do layout no Figma à implementação responsiva.
+
+Também atuo com redes, manutenção e suporte técnico.
 
 ## Projetos em destaque
 
-| Projeto | O que você encontra | Tecnologias |
-| --- | --- | --- |
-| **[TreinoUp](https://github.com/Juninho-Ovidio/TreinoUp)** | App instalável para acompanhar alimentação, treinos e evolução física. | Next.js · TypeScript · Supabase |
-| **[Gabriel Personal](https://github.com/Juninho-Ovidio/GPersonal)** | Landing page responsiva para apresentar serviços de personal trainer e consultoria online. | React · vinext · Cloudflare |
+### TreinoUp
+
+Desenvolvi um aplicativo web instalável para acompanhar alimentação e treinos pelo celular. O projeto reúne diário alimentar, metas de macronutrientes e registro de peso e medidas em uma interface mobile-first.
+
+**Tecnologias** · Next.js, TypeScript, Tailwind CSS e Supabase
+
+[Ver código e instruções de instalação →](https://github.com/Juninho-Ovidio/TreinoUp)
+
+### Gabriel Personal
+
+Criei uma landing page responsiva para apresentar os serviços de personal trainer presencial e consultoria on-line do Gabriel Personal. A página organiza as modalidades de atendimento e facilita o acesso às informações de cada serviço pelo celular.
+
+**Tecnologias** · React, vinext e Cloudflare Sites
+
+[Ver código do projeto →](https://github.com/Juninho-Ovidio/GPersonal)
 
 ## Ferramentas
 
