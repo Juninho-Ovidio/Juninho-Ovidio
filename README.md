@@ -1,27 +1,31 @@
-![Juninho Ovidio · Front-end e web design](./assets/portfolio-cover.svg)
+# Oi, sou o Juninho 👋
 
-## Tem um projeto em mente?
+<img align="right" width="230" alt="Ilustração de uma estação de trabalho" src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png">
 
-Desenho e desenvolvo sites, lojas virtuais e interfaces web. Cuido do layout no Figma e da implementação responsiva, com atenção ao que a pessoa precisa fazer em cada tela.
+Sou **desenvolvedor front-end e web designer**. Desenho interfaces no Figma e transformo esses layouts em sites, lojas virtuais e aplicativos que funcionam bem no celular.
 
-**[Conversar sobre meu projeto no LinkedIn ↗](https://www.linkedin.com/in/jaciel-junior-a935a0241)**
+🎨 **Do design ao código** · Figma, React, Next.js e TypeScript.  
+🛠️ **Além da web** · Também trabalho com redes, infraestrutura e suporte técnico.
 
-## Trabalhos selecionados
+Tem um site em mente? Me conte o que você quer criar.
 
-### Gabriel Personal · Landing page de serviços
+[![Conversar no LinkedIn](https://img.shields.io/badge/Conversar_no_LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/jaciel-junior-a935a0241)
 
-Quem procura acompanhamento precisa entender os planos e saber como agendar. Reuni método, modalidades e depoimentos em uma página com acesso direto à avaliação e ao WhatsApp.
+<br clear="right">
 
-**[Visitar a landing page ↗](https://gabriel-personal-premium.dkobi14.chatgpt.site)**　·　[Código no GitHub](https://github.com/Juninho-Ovidio/GPersonal)  
-`React`　`vinext`　`Cloudflare`
+## 🚀 Projetos para explorar
 
-### TreinoUp · Aplicativo web para celular
+| Projeto | O que você pode experimentar | Links |
+| --- | --- | --- |
+| **Gabriel Personal** | Conheça os planos de acompanhamento e veja o caminho até o agendamento de uma avaliação. | [Visitar site](https://gabriel-personal-premium.dkobi14.chatgpt.site) · [Código](https://github.com/Juninho-Ovidio/GPersonal) |
+| **TreinoUp** | Explore um aplicativo instalável para registrar refeições e treinos e acompanhar metas diárias pelo celular. | [Abrir app](https://treinoup.vercel.app) · [Código](https://github.com/Juninho-Ovidio/TreinoUp) |
 
-Desenvolvi um diário de alimentação e treinos que pode ser instalado na tela inicial. Ele reúne refeições, água, peso e metas diárias para que o usuário acompanhe sua evolução em um só lugar.
+## 💻 Tecnologias que uso
 
-**[Experimentar o TreinoUp ↗](https://treinoup.vercel.app)**　·　[Código no GitHub](https://github.com/Juninho-Ovidio/TreinoUp)  
-`Next.js`　`TypeScript`　`Supabase`
+![Figma](https://img.shields.io/badge/Figma-512DA8?style=flat-square&logo=figma&logoColor=white)
+![React](https://img.shields.io/badge/React-123345?style=flat-square&logo=react)
+![Next.js](https://img.shields.io/badge/Next.js-181818?style=flat-square&logo=nextdotjs)
+![TypeScript](https://img.shields.io/badge/TypeScript-225A91?style=flat-square&logo=typescript&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-163D32?style=flat-square&logo=supabase)
 
----
-
-**Vamos conversar?** Me conte o que você quer lançar, para quem e qual ação o visitante deve conseguir realizar. [Falar com Juninho no LinkedIn ↗](https://www.linkedin.com/in/jaciel-junior-a935a0241)
+<sub>Ilustração por <a href="https://github.com/MicaelliMedeiros">Micaelli Medeiros</a> · Layout inspirado nos <a href="https://github.com/iuricode/readme-template">modelos de iuricode</a>.</sub>
