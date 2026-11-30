@@ -1,11 +1,11 @@
-# Oi, sou o Juninho 👋
+# Oi, sou o Juninho Ovidio
 
 <img align="right" width="230" alt="Ilustração de uma estação de trabalho" src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png">
 
 Sou **desenvolvedor front-end e web designer**. Desenho interfaces no Figma e transformo esses layouts em sites, lojas virtuais e aplicativos que funcionam bem no celular.
 
-🎨 **Do design ao código** · Figma, React, Next.js e TypeScript.  
-🛠️ **Além da web** · Também trabalho com redes, infraestrutura e suporte técnico.
+ **Do design ao código** · Figma, React, Next.js e TypeScript.  
+ **Além da web** · Também trabalho com redes, infraestrutura e suporte técnico.
 
 Tem um site em mente? Me conte o que você quer criar.
 
@@ -13,14 +13,14 @@ Tem um site em mente? Me conte o que você quer criar.
 
 <br clear="right">
 
-## 🚀 Projetos para explorar
+##  Projetos para explorar
 
 | Projeto | O que você pode experimentar | Links |
 | --- | --- | --- |
 | **Gabriel Personal** | Conheça os planos de acompanhamento e veja o caminho até o agendamento de uma avaliação. | [Visitar site](https://gabriel-personal-premium.dkobi14.chatgpt.site) · [Código](https://github.com/Juninho-Ovidio/GPersonal) |
 | **TreinoUp** | Explore um aplicativo instalável para registrar refeições e treinos e acompanhar metas diárias pelo celular. | [Abrir app](https://treinoup.vercel.app) · [Código](https://github.com/Juninho-Ovidio/TreinoUp) |
 
-## 💻 Tecnologias que uso
+##  Tecnologias que uso
 
 ![Figma](https://img.shields.io/badge/Figma-512DA8?style=flat-square&logo=figma&logoColor=white)
 ![React](https://img.shields.io/badge/React-123345?style=flat-square&logo=react)
