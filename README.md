@@ -17,7 +17,7 @@ Desenvolvi um aplicativo web instalável para acompanhar alimentação e treinos
 
 **Tecnologias** · Next.js, TypeScript, Tailwind CSS e Supabase
 
-[Ver código e instruções de instalação →](https://github.com/Juninho-Ovidio/TreinoUp)
+[Abrir o TreinoUp](https://treinoup.vercel.app) · [Código e instalação](https://github.com/Juninho-Ovidio/TreinoUp)
 
 ### Gabriel Personal
 
@@ -25,7 +25,7 @@ Criei uma landing page responsiva para apresentar os serviços de personal train
 
 **Tecnologias** · React, vinext e Cloudflare Sites
 
-[Ver código do projeto →](https://github.com/Juninho-Ovidio/GPersonal)
+[Visitar o site](https://gabriel-personal-premium.dkobi14.chatgpt.site) · [Código do projeto](https://github.com/Juninho-Ovidio/GPersonal)
 
 ## Ferramentas
 
@@ -33,4 +33,6 @@ Criei uma landing page responsiva para apresentar os serviços de personal train
 **Desenvolvimento** · JavaScript, TypeScript, React e Next.js  
 **Dados e versionamento** · Supabase, Git e GitHub
 
-[Explorar meus repositórios →](https://github.com/Juninho-Ovidio?tab=repositories)
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/jaciel-junior-a935a0241) · [Explorar meus repositórios →](https://github.com/Juninho-Ovidio?tab=repositories)
