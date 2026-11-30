@@ -1,9 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="224" viewBox="0 0 960 224">
   <title>Juninho Ovidio</title>
   <defs>
-    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+    <linearGradient id="background" x2="100%" y2="100%" gradientUnits="objectBoundingBox">
       <stop stop-color="#101724"/>
       <stop offset="1" stop-color="#1B2C40"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#58E4BA" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#58E4BA" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop stop-color="#B3FFDE"/>
+      <stop offset="1" stop-color="#31B9AB"/>
+    </linearGradient>
+    <linearGradient id="left" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop stop-color="#306777"/>
+      <stop offset="1" stop-color="#133544"/>
+    </linearGradient>
+    <linearGradient id="right" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop stop-color="#257A78"/>
+      <stop offset="1" stop-color="#0D2939"/>
     </linearGradient>
     <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1.25" fill="#7E9BB8" opacity=".26"/>
@@ -13,9 +29,17 @@
   <g clip-path="url(#frame)">
     <rect width="960" height="224" fill="url(#background)"/>
     <rect x="710" width="250" height="224" fill="url(#dots)"/>
-    <path d="M720 112h24m128 0h88M808 0v48m0 128v48" stroke="#58748E" stroke-width="1.5"/>
-    <rect x="744" y="48" width="128" height="128" rx="28" fill="#163437" stroke="#65E8C7" stroke-opacity=".65" stroke-width="2"/>
-    <path d="m786 98-15 14 15 14m44-28 15 14-15 14m-13-37-18 46" fill="none" stroke="#65E8C7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="812" cy="192" rx="118" ry="34" fill="url(#glow)"/>
+    <path d="m698 149 114 59 114-59-114-59z" fill="none" stroke="#65E8C7" stroke-opacity=".24"/>
+    <path d="m727 74 85-44 85 44-85 44z" fill="url(#top)" stroke="#9EF8DA" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M727 74l85 44v73l-85-44z" fill="url(#left)" stroke="#6DE6CD" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M812 118l85-44v73l-85 44z" fill="url(#right)" stroke="#6DE6CD" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="m749 74 63-32 63 32-63 32z" fill="none" stroke="#E2FFF4" stroke-opacity=".55"/>
+    <path d="m777 74 35-18 35 18-35 18z" fill="#E2FFF4" fill-opacity=".32"/>
+    <g transform="matrix(1 .518 0 1 739 98)" fill="none" stroke="#ECFFF9" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m17 5-10 10 10 10m27-20 10 10-10 10M35 0l-9 30"/>
+    </g>
+    <path d="m829 133 47-24m-47 36 37-19m-37 31 26-13" fill="none" stroke="#8DEBD5" stroke-opacity=".7" stroke-width="2" stroke-linecap="round"/>
     <rect x="54" y="55" width="52" height="4" rx="2" fill="#65E8C7"/>
     <text x="51" y="126" fill="#F5F8FC" font-family="system-ui, Segoe UI, sans-serif" font-size="64" font-weight="750">Juninho Ovidio</text>
     <text x="55" y="173" fill="#BCE5E0" font-family="system-ui, Segoe UI, sans-serif" font-size="25">Front-end · Web design · Infraestrutura de TI</text>
